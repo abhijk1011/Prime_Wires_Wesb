@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.primewires.in/</loc>
-    <lastmod>2026-10-11</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -106,8 +106,58 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.primewires.in/knowledge-centre.html</loc>
-    <lastmod>2026-08-10</lastmod>
+    <loc>https://www.primewires.in/blog.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.primewires.in/how-to-choose-stitching-wire-for-corrugated-boxes.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.primewires.in/stitching-wire-sizes-gauge-chart.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.primewires.in/stitching-wire-breaking-jamming-troubleshooting.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.primewires.in/galvanised-stitching-wire-coating-weight.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.primewires.in/stitching-wire-export-cartons-rust.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.primewires.in/book-stitching-wire-flat-vs-round.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.primewires.in/brass-copper-vs-copper-coated-stitching-wire.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.primewires.in/stitching-wire-manufacturer-quality-checklist.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.primewires.in/binding-wire-gauge-weight-consumption.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.primewires.in/mild-steel-wire-types-hb-hhb-annealed-gi.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -127,7 +177,7 @@
   </url>
   <url>
     <loc>https://www.primewires.in/faq.html</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

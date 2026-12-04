@@ -580,6 +580,136 @@
     });
   }
 
+  /* ---------------- blog hub: topic filter ---------------- */
+
+  /* Chips carry data-filter; cards carry data-cat (space separated). Without
+     scripts every card shows and the chips stay hidden, so nothing is lost. */
+  function initBlogFilter(){
+    var bar = document.querySelector("[data-filters]");
+    var grid = document.querySelector("[data-posts]");
+    if (!bar || !grid) return;
+    bar.hidden = false;
+    var chips = bar.querySelectorAll("[data-filter]");
+    var cards = grid.querySelectorAll("[data-cat]");
+    var empty = document.querySelector("[data-posts-empty]");
+    function apply(cat){
+      var shown = 0;
+      chips.forEach(function(c){
+        var on = c.getAttribute("data-filter") === cat;
+        c.classList.toggle("is-on", on);
+        c.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      cards.forEach(function(card){
+        var cats = (card.getAttribute("data-cat") || "").split(" ");
+        var show = cat === "all" || cats.indexOf(cat) > -1;
+        card.hidden = !show;
+        if (show) shown++;
+      });
+      if (empty) empty.hidden = shown > 0;
+    }
+    chips.forEach(function(c){
+      c.addEventListener("click", function(){ apply(c.getAttribute("data-filter")); });
+    });
+    apply("all");
+  }
+
+  /* ---------------- article: contents rail ---------------- */
+
+  /* Collapse the contents list on narrow screens, where it sits above the
+     article, and mark the section being read on wide ones. */
+  function initToc(){
+    var toc = document.querySelector("[data-toc]");
+    if (!toc) return;
+    if (window.matchMedia("(max-width:1023px)").matches) toc.removeAttribute("open");
+    if (!("IntersectionObserver" in window)) return;
+    var links = toc.querySelectorAll("a[href^='#']");
+    var map = {};
+    links.forEach(function(a){ map[a.getAttribute("href").slice(1)] = a; });
+    var current = null;
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting && map[e.target.id]){
+          if (current) current.classList.remove("is-active");
+          current = map[e.target.id];
+          current.classList.add("is-active");
+        }
+      });
+    }, { rootMargin:"-110px 0px -65% 0px", threshold:0 });
+    Object.keys(map).forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) io.observe(el);
+    });
+  }
+
+  /* ---------------- FAQ: search, categories, deep links ---------------- */
+
+  function initFaq(){
+    var page = document.querySelector("[data-faq-page]");
+    if (!page) return;
+    var input = document.querySelector("[data-faq-search]");
+    var groups = page.querySelectorAll(".faq-group");
+    var empty = page.querySelector("[data-faq-empty]");
+    var count = document.querySelector("[data-faq-count]");
+    var cats = document.querySelectorAll(".faq-cats a");
+    var total = page.querySelectorAll(".faq details").length;
+    var box = document.querySelector(".faq-search");
+    if (box) box.hidden = false;
+
+    /* A link to /faq.html#some-question opens that answer. */
+    function openHash(){
+      var id = decodeURIComponent(location.hash.slice(1));
+      if (!id) return;
+      var el = document.getElementById(id);
+      if (el && el.tagName === "DETAILS"){ el.open = true; }
+    }
+    openHash();
+    window.addEventListener("hashchange", openHash);
+
+    function norm(t){ return t.toLowerCase().replace(/[×x]/g, "x").replace(/[^a-z0-9.x ]+/g, " "); }
+
+    if (input){
+      input.addEventListener("input", function(){
+        var q = norm(input.value).trim();
+        var words = q ? q.split(/\s+/) : [];
+        var shown = 0;
+        groups.forEach(function(g){
+          var any = false;
+          g.querySelectorAll("details").forEach(function(d){
+            var text = d.getAttribute("data-text");
+            if (!text){ text = norm(d.textContent); d.setAttribute("data-text", text); }
+            var hit = words.every(function(w){ return text.indexOf(w) > -1; });
+            d.hidden = !hit;
+            if (words.length) d.open = hit && shown < 3;
+            if (hit){ any = true; shown++; }
+          });
+          g.hidden = !any;
+        });
+        if (!words.length){
+          page.querySelectorAll(".faq details").forEach(function(d){ d.open = false; });
+        }
+        if (empty) empty.hidden = shown > 0;
+        if (count) count.textContent = words.length ? shown + " of " + total + " questions match" : total + " questions answered";
+      });
+    }
+
+    if (!("IntersectionObserver" in window) || !cats.length) return;
+    var byId = {};
+    cats.forEach(function(a){ byId[a.getAttribute("href").slice(1)] = a; });
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting && byId[e.target.id]){
+          cats.forEach(function(a){ a.classList.remove("is-active"); });
+          var a = byId[e.target.id];
+          a.classList.add("is-active");
+          if (a.scrollIntoView && window.matchMedia("(max-width:1023px)").matches){
+            a.parentNode.scrollTo({ left: a.offsetLeft - 16, behavior: REDUCE ? "auto" : "smooth" });
+          }
+        }
+      });
+    }, { rootMargin:"-120px 0px -60% 0px", threshold:0 });
+    groups.forEach(function(g){ io.observe(g); });
+  }
+
   /* ---------------- boot ---------------- */
 
   document.addEventListener("DOMContentLoaded", function(){
@@ -597,5 +727,8 @@
     initHeroVideo();
     initVideo();
     initRfqForm();
+    initBlogFilter();
+    initToc();
+    initFaq();
   });
 })();

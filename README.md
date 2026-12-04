@@ -89,7 +89,9 @@ galvanised-stitching-wire.html    Deep product page — the TEMPLATE for the oth
 cost-per-pin.html                 Cost per pin + length/weight calculators
 machine-compatibility.html        Machine finder + full reference table
 gi-vs-brass-stitching-wire.html   Flagship comparison article
-knowledge-centre.html             Article hub (2 live, 8 outlined)
+blog.html                         Blog hub: 11 articles, topic filter, quick answers
+faq.html                          65 FAQs in 8 topics, live search, one anchor per question
+<ten article slugs>.html          Blog articles, Dec 2026 (see Blog and FAQs below)
 about.html                        Plant, quality regime, export
 contact.html                      Contact us: address, phone, email, directions
 enquiry.html                      Enquiry (RFQ) form, Netlify form "rfq"
@@ -178,12 +180,46 @@ reconstruction from the old site's machine list.
 
 ---
 
+## Blog and FAQs (Dec 2026)
+
+Built from search research on what Indian B2B buyers ask: trade sizes (14x25, 17x25), price and
+pins per kg, rust in export containers, breaking and jamming, binding wire per tonne of rebar,
+and H.B. vs H.H.B. vs annealed vs G.I. Every article follows the same answer first pattern:
+
+1. An **In short** box that answers the title question in two or three sentences, plus key points.
+   This is the passage AI Overviews, ChatGPT and Perplexity lift.
+2. Question led H2s, a sticky table of contents with scrollspy, data tables with captions.
+3. Five FAQs at the foot, marked up as `FAQPage`, and three related articles.
+4. Author is the Organization ("Prime Wires technical team"), not a named person.
+
+| Article | Main queries |
+|---|---|
+| how-to-choose-stitching-wire-for-corrugated-boxes | which stitching wire for boxes, grade and size |
+| stitching-wire-sizes-gauge-chart | 14x25 meaning, size chart, metres and pins per kg |
+| stitching-wire-breaking-jamming-troubleshooting | wire breaking, jamming, buckling, dust |
+| galvanised-stitching-wire-coating-weight | g/m² zinc, G.I. vs rust resistant vs Power G.I. |
+| stitching-wire-export-cartons-rust | container rain, export cartons rusting |
+| book-stitching-wire-flat-vs-round | book stitching wire, flat or round |
+| brass-copper-vs-copper-coated-stitching-wire | which stitching wire cannot rust |
+| stitching-wire-manufacturer-quality-checklist | choosing a supplier, tests, certificates |
+| binding-wire-gauge-weight-consumption | binding wire per tonne, gauge, metres per kg |
+| mild-steel-wire-types-hb-hhb-annealed-gi | H.B., H.H.B., annealed, G.I. wire |
+
+The pages are static HTML. Shared CSS is the "Blog and FAQ" block at the end of `site.css`;
+`initBlogFilter`, `initToc` and `initFaq` in `site.js` drive the topic chips, the contents
+scrollspy and the FAQ search. Without JavaScript every article and every answer is still shown.
+
+**For the client to confirm:** the size guidance by board (×25 sizes for 3 and 5 ply, ×22 for
+heavier board), and the binding wire allowance (8 to 13 kg per tonne, a site estimating rule,
+not a Prime Wires specification). Prices in the articles are an illustrative ₹100 per kg only.
+
 ## SEO / AEO / GEO — what's implemented
 
 - Clean semantic HTML, one `<h1>` per page, correct heading order.
 - Full schema graph: `Organization` (one node, referenced by `@id` from every page),
   `WebSite`, `BreadcrumbList` on every inner page, `FAQPage` on home / product / article /
-  machine pages, `TechArticle` on the comparison piece.
+  machine pages, `TechArticle` on the comparison piece, `BlogPosting` + `FAQPage` on every blog
+  article, `Blog` with a `blogPost` list on `blog.html`, one `FAQPage` of 65 questions on `faq.html`.
 - FAQ answers are written to be **lifted whole** by an AI assistant — self-contained, specific,
   numeric, no "as mentioned above". This is the actual mechanic behind GEO.
 - `llms.txt` at root: a plain-text summary of the product range and the key technical facts,
@@ -256,8 +292,8 @@ After launch, in order:
 - **Live chat** — not included. Add only if someone will genuinely answer it.
 - **Downloads centre** — the brief asks for PDF datasheets and certificates. The product pages are
   structured to take a downloads block; the PDFs need producing.
-- **Eight knowledge-centre articles** are outlined and titled but not written. They are the
-  content workstream, and content is the real bottleneck on a project like this — not design.
+- ~~**Eight knowledge-centre articles** are outlined and titled but not written.~~ **Done, Dec 2026.**
+  Ten articles are live on the blog and `knowledge-centre.html` 301s to `blog.html`. See Blog and FAQs.
 
 ---
 
@@ -268,5 +304,5 @@ narrow topic space; past roughly 50–60 pages you start producing near-duplicat
 each other and read as bulk-generated, which is now actively penalised rather than rewarded.
 
 Forty deep, specification-heavy, genuinely expert pages will outperform three hundred thin ones —
-in Google and in LLM retrieval both. The ten titles in the knowledge centre are the first tranche.
-Write those properly, measure, then extend.
+in Google and in LLM retrieval both. The ten blog articles of Dec 2026 are the first tranche.
+Measure them, then extend.

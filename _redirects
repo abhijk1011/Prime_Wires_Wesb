@@ -14,3 +14,9 @@
 
 /products.html    /stitching-wires.html    301
 /products         /stitching-wires.html    301
+
+# knowledge-centre.html was the first article hub. The blog replaced it in
+# December 2026, so both forms of the old URL go to the new hub.
+
+/knowledge-centre.html    /blog.html    301
+/knowledge-centre         /blog.html    301
