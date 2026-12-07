@@ -830,3 +830,46 @@ textarea.inp{min-height:90px;resize:vertical;font-family:var(--font-sans)}
   .ladder__row{grid-template-columns:110px 1fr 1fr}
   .cmp-row{grid-template-columns:96px 1fr 70px}
 }
+
+/* ---------- knowledge centre: long form articles, FAQ hub, glossary ----------
+   Added Dec 2026 with the generated guides (tools/content). Same tokens, no new
+   colours. Article sections use a shorter rhythm than the marketing pages so a
+   ten section guide does not read as mostly white space. */
+.sect--mid{padding:calc(var(--space-section) * .62) 0}
+.prose ul,.prose ol{margin:0 0 var(--space-3);padding-left:1.3em;font-size:var(--text-sm);line-height:var(--lh-body);color:var(--text-body)}
+.prose ul{list-style:disc}
+.prose ol{list-style:decimal}
+.prose li{margin-bottom:7px;padding-left:2px}
+.prose li::marker{color:var(--accent);font-family:var(--font-mono);font-size:.92em}
+.prose h3{font-family:var(--font-display);font-size:1.02rem;line-height:1.35;color:var(--text-primary);margin:var(--space-5) 0 var(--space-2)}
+.prose h3:first-child{margin-top:0}
+.prose a{color:var(--accent);text-decoration:underline;text-decoration-color:rgba(220,24,32,.35);text-underline-offset:3px}
+.prose a:hover{text-decoration-color:var(--accent)}
+.prose .tbl-wrap{margin:var(--space-4) 0 var(--space-3)}
+.prose .tbl a{color:var(--accent)}
+.prose--wide,.prose--wide p{max-width:none}
+.prose--wide>p,.prose--wide>ul,.prose--wide>ol{max-width:var(--measure)}
+.prose .note{font-family:var(--font-mono);font-size:var(--text-xs);color:var(--text-secondary);line-height:1.6}
+.phero__meta{margin-top:18px;font-family:var(--font-mono);font-size:var(--text-xs);letter-spacing:.02em;color:#C9C8E4}
+.out__short p{margin-top:16px;font-size:var(--text-sm);line-height:1.65;color:var(--text-primary);max-width:70ch}
+.out__short strong{color:var(--accent)}
+.toc{border:1px solid var(--border);border-radius:var(--radius);background:var(--surface-raised);padding:var(--space-5) var(--space-6)}
+.toc ol{list-style:decimal;margin:12px 0 0;padding-left:1.4em;columns:2;column-gap:var(--space-7);font-size:var(--text-sm)}
+.toc li{margin-bottom:7px;break-inside:avoid;color:var(--text-secondary)}
+.toc li::marker{font-family:var(--font-mono);color:var(--accent)}
+.toc a{color:var(--text-primary)}
+.toc a:hover{color:var(--accent)}
+@media (max-width:699px){.toc ol{columns:1}}
+.chips a.chip{display:inline-block}
+.faq__a ul{list-style:disc;padding-left:1.3em;margin:0 0 10px;font-size:var(--text-sm);color:var(--text-body);line-height:var(--lh-body)}
+.faq__a a{color:var(--accent)}
+.gloss{margin:0}
+.gloss__item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:var(--space-5);padding:18px 0;border-top:1px solid var(--border)}
+.gloss__item:last-child{border-bottom:1px solid var(--border)}
+.gloss dt{font-family:var(--font-display);font-weight:700;font-size:15px;color:var(--text-primary)}
+.gloss dd{margin:0;font-size:var(--text-sm);line-height:var(--lh-body);color:var(--text-body)}
+.gloss dd a{color:var(--accent)}
+@media (max-width:699px){.gloss__item{grid-template-columns:1fr;gap:6px}}
+/* On phones the article photo would push the "In short" answer a full screen down;
+   the same product appears again in the side card and the products grid. */
+@media (max-width:600px){.phero__media--article{display:none}}

@@ -36,4 +36,10 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
+# For AI assistants: a summary with an index of every guide, and the full text
+# of the site in one Markdown file. Every page also has a Markdown copy at its
+# own URL with .md added (for example /faq.html.md).
+#   https://www.primewires.in/llms.txt
+#   https://www.primewires.in/llms-full.txt
+
 Sitemap: https://www.primewires.in/sitemap.xml

@@ -30,3 +30,23 @@
   for = "/assets/video/*"
   [headers.values]
     Cache-Control = "public, max-age=2592000"
+
+# Markdown copies of every page, for AI assistants (built by tools/llm/build_llm.py).
+# Served as UTF-8 Markdown, and kept out of search results so they never compete
+# with the HTML page they mirror. Crawlers and assistants can still read them.
+[[headers]]
+  for = "/*.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+# llms.txt and llms-full.txt hold ₹, ², × and µ: say UTF-8 so nothing is garbled.
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+
+[[headers]]
+  for = "/llms-full.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"

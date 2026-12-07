@@ -1,0 +1,89 @@
+# Prime Wires Pvt. Ltd.
+
+> Manufacturer and exporter of quality wires since 1998: flat and round stitching
+> wires, M.S. and G.I. wires for various industries, and wire products, made at its
+> own plant in Vasai (Waliv, Vasai East, Palghar, Maharashtra 401208, India).
+> Products are sold under the brand name Prime. Established 1998. The product range is three categories: Steel Wires (7 products),
+> Stitching Wires (7 grades plus book stitching wire and staple pin wire) and Wire Products
+> (wire nails, wire ropes and springs). Supplies box makers, printers, builders and
+> manufacturers directly, sells wholesale to dealers, distributors and retailers,
+> manufactures private label and white label wire for other brands, and exports to
+> Europe, Africa and Asia. ISO 9001:2015 certified. 50+ employees.
+
+Site: https://www.primewires.in/
+Contact: +91 99678 88837 (phone and WhatsApp), info@primewires.in, https://www.primewires.in/enquiry.html
+Full text of every page in one file: https://www.primewires.in/llms-full.txt
+
+## Steel Wires
+
+Mild steel wire in hard, half hard and annealed tempers; high carbon wire
+patented and drawn to tensile; and zinc coated wire for outdoor service.
+Chemistry, temper and coating class are stated for every product.
+
+Sub group 1, mild steel, drawn:
+
+- [H.B. wire (hard bright)](https://www.primewires.in/hard-bright-wire.html): Low carbon mild steel, cold drawn with no anneal after the final pass. Carbon 0.05 to 0.20%. Tensile 550 to 900 N/mm², falling as diameter rises. Diameter 1.00 to 6.00 mm. IS 280 : 2006. Used by the galvanising, copper coating and construction industries and by spring manufacturers; also nails, fasteners, welded mesh, paint rollers.
+- [H.H.B. wire (half hard bright)](https://www.primewires.in/half-hard-bright-wire.html): The same steel process annealed to a half hard temper. Tensile 450 to 600 N/mm², elongation 8 to 15%. Carbon 0.05 to 0.20%, diameter 1.30 to 6.00 mm. The cold heading grade, the softer and more formable of the two, not the stronger. IS 280 : 2006.
+- [Annealed wire](https://www.primewires.in/annealed-wire.html): Soft annealed after drawing. Carbon 0.05 to 0.20%. Tensile 320 to 450 N/mm², elongation 15 to 25%, diameter 1.00 to 6.00 mm. Finish black annealed. Feedstock for stitching wire, chain, G.I. wire and baling wire. IS 280 : 2006.
+- [Binding wire](https://www.primewires.in/binding-wire.html): Soft annealed, for RCC rebar tying. 16 SWG (1.63 mm), 18 SWG (1.22 mm), 20 SWG (0.91 mm). Tensile 300 to 450 N/mm², elongation 15% minimum. Black annealed or galvanised. Packed in coils and bundles. IS 280 : 2006.
+- [Baling wire](https://www.primewires.in/baling-wire.html): Annealed wire, also called bale wire, farm wire or soft wire, for banding corrugated cardboard, paper, textiles, aluminium and other recycling materials. 2.00 to 4.06 mm (14 to 8 SWG). Tensile 350 to 550 N/mm² annealed, elongation 12% minimum. Supplied in coils. IS 280 : 2006. Even tensile strength and elongation, so it ties a strong knot with very little stretch.
+
+Sub group 2, carbon steel and coated:
+
+- [High carbon wire](https://www.primewires.in/high-carbon-wire.html): Also called spring steel wire. High carbon steel, patented and cold drawn. Carbon 0.36 to 0.90%. Grades 1, 2 and 3, or to customer specification. Tensile 1,100 to 2,200 N/mm², falling as diameter rises. Diameter 0.20 to 5.00 mm. Finishes patented, hard drawn, phosphate coated, oiled or clean surface. Hardness, tensile, size tolerance and coil weight to customer specification. For springs, wire ropes, wire netting, hair pins, imitation jewellery, packing items, nails and pins.
+- [G.I. wire](https://www.primewires.in/galvanised-gi-wire.html): Mild steel carrying a zinc coating, hot dip or electro galvanised (both offered). Hot dip coating weight: light 40 to 120 g/m², medium 75 to 150 g/m², heavy 150 to 275 g/m², by diameter. Electro galvanised 8 to 40 g/m². Diameter 0.30 to 2.50 mm. IS 280 : 2006 base wire plus IS 4826 : 1979 zinc coating. For fencing, wire mesh and netting, wire ropes, cables and cable armouring, stitching and binding wire, imitation jewellery, construction, electricals and engineering work.
+
+## Stitching Wires
+
+We manufacture flat and round stitching wires for corrugated boxes, books,
+cheque books, leaflets and printed work, in seven grades. Sizes: 12×25, 14×25, 17×25, 12×22, 14×22 and 15×22.
+Coating weight and tensile band are stated for every grade.
+
+- [G.I. stitching wire](https://www.primewires.in/galvanised-stitching-wire.html): Mild steel core, electro galvanised zinc 8 to 12 g/m². Tensile 700 to 900 N/mm², elongation 2 to 6%. Sizes 12×25, 14×25, 17×25, 12×22, 14×22 and 15×22. Corrosion life low, dry storage only. Baseline cost. The volume grade.
+- [Rust resistant stitching wire](https://www.primewires.in/rust-resistant-stitching-wire.html): Heavy electro zinc 30 to 40 g/m². Tensile 700 to 900 N/mm². Corrosion life moderate, 1.1× cost. Same sizes as G.I., so no head reset. For monsoon storage and long inland transit.
+- [Power G.I. stitching wire](https://www.primewires.in/power-gi-stitching-wire.html): Maximum electro zinc 75 to 80 g/m². Tensile 700 to 900 N/mm². Corrosion life high, 1.3× cost. Spools 5, 15, 25 kg. The heaviest galvanised grade, for coastal warehousing and extended storage.
+- [Stainless steel stitching wire](https://www.primewires.in/stainless-steel-stitching-wire.html): Solid stainless, no coating. Two families. Ferritic (magnetic, 430 type) registers on inline metal detectors; austenitic (nonmagnetic, 304 or 302 type) is specified where a magnetic response is itself the problem, and is markedly harder for a metal detector to see. Sizes 12×25, 14×25, 17×25, 12×22, 14×22 and 15×22. Immune to red rust. Tensile band, cost and spool sizes are pending confirmation and quoted on application.
+- [Copper coated stitching wire](https://www.primewires.in/copper-coated-stitching-wire.html): Mild steel core, electro copper 6 to 10 g/m². Tensile 700 to 900 N/mm². Sizes 12×25, 14×25, 17×25, 12×22, 14×22 and 15×22. Bright red gold. An appearance grade, not a corrosion grade, because copper is noble to steel, so where the plating is breached the steel beneath corrodes faster, the opposite of what zinc does. 1.25× cost.
+- [Pure brass stitching wire](https://www.primewires.in/pure-brass-stitching-wire.html): Solid copper and zinc alloy, no steel in the section and no coating to fail. Tensile 620 to 780 N/mm², density 8.52 g/cm³. Sizes 12×25, 14×25, 17×25, 12×22, 14×22 and 15×22. Immune, tarnishes cosmetically but cannot rust. 13× cost. The export, pharmaceutical and food standard.
+- [Pure copper stitching wire](https://www.primewires.in/pure-copper-stitching-wire.html): Solid electrolytic copper. Tensile 380 to 520 N/mm², density 8.90 g/cm³. Sizes 12×25, 14×25, 17×25, 12×22, 14×22 and 15×22. Cannot rust, with no iron in the section to form red oxide. Softest clinch of any grade, for multiwall board and older heads. 14.5× cost.
+
+Book stitching wire is round wire for binding books, notebooks, leaflets,
+catalogues and cheque books, and for spiral and Wire O binding. Supplied on
+spools (plastic spools 1 to 250 kg; 2 kg spools, 12 per 24 kg carton; 5 kg
+spools, 4 per carton; 15 kg spools, one per carton) or in coils (1 to 100 kg;
+1.6 kg coils, 18 per 28.80 kg carton). Runs on LineOmatic, Bielomatik, Muller
+Martini, ECH Will, JoyDzign and other book stitchers. Narrow flat book stitching
+wire is also made: 24 to 26 gauge on 2 and 5 kg spools, in galvanised, copper
+coated, pure brass and pure copper, for heads suited to flat wire. See
+https://www.primewires.in/stitching-wires.html#book
+
+Staple pin wire: mild steel wire, electro galvanised, for making staple pins.
+See https://www.primewires.in/stitching-wires.html#staple-pin
+
+## Wire Products
+
+Finished wire products, quoted to the buyer's type, size and quantity.
+
+- [Wire nails](https://www.primewires.in/wire-products.html#wire-nails): Three types. M.S. nails, from mild steel wire drawn at our own plant, the lowest cost. High carbon (high tensile) nails, premium, slightly costlier than M.S. Stainless steel nails, the best rust resistance and the costliest.
+- [Wire ropes](https://www.primewires.in/wire-products.html#wire-ropes): Five types. Commercial (mild steel wire, low cost), high tensile (high carbon steel wire, for general and heavy engineering), G.I. (high tensile hot dip galvanised wire), stainless steel (SS 304 and SS 316) and PVC coated (any of these with a coloured or clear PVC coating). Made in the sizes and quantities the buyer needs.
+- [Springs](https://www.primewires.in/wire-products.html#springs): Compression, tension and torsion springs and wire forms, from spring steel, galvanised or stainless steel wire drawn at our own plant. Used in hangers, LED lights, hair clips, ball pens, files, material handling equipment, electrical switches and other industrial equipment.
+
+## Tools
+
+- [Cost per pin calculator](https://www.primewires.in/cost-per-pin.html): Choose grade and size (12×25, 14×25, 17×25, 12×22, 14×22), enter the price per kilogram and the wire consumed per stitch (30 mm by default). Gives metres of wire per kilogram, pins per kilogram and cost per pin. Cross section (width × thickness) × density × length per pin × price per kilogram. Densities used: 7.85 g/cm³ mild steel, 8.52 brass, 8.90 copper. No scrap allowance, no wastage factor. Also converts reel weight to metres.
+- [Machine compatibility finder](https://www.primewires.in/machine-compatibility.html): Gauge range, spool format and grade for Insun, Gods Will, MEPL, Bielomatik, ECH, Joy Dzign and manual or foot stitchers.
+
+## Key technical facts
+
+- Grade changes the metal and the coating, not the section. A head set for 23 gauge runs any grade at 23 gauge without adjustment; changing gauge is what requires a reset.
+- Galvanised stitching wire is rust resistant, not rust proof. The zinc is a coating over a mild steel core, so where it is scratched or worn through, the steel underneath can corrode. Genuinely rust free stitching means a solid alloy with no steel in it, meaning pure brass or pure copper.
+- Zinc is anodic to steel and goes on protecting it even where the coating is breached. Copper is cathodic to steel and accelerates corrosion at a breach. This is why copper coated is an appearance grade and galvanised is a corrosion grade.
+- Gauge selection: 20 to 22 gauge for multiwall and heavy duty corrugated; 23 to 24 gauge for most single and double wall carton work; 25 to 26 gauge for light board, book stitching and saddle stitching.
+- At 23 gauge a typical corrugated stitch consumes about 45 mm of wire, roughly 0.36 g. At an indicative ₹92/kg that is about 3.3 paise per stitch, or around 26 paise for an eight stitch carton.
+- On a ₹42 carton at 23 gauge with eight stitches, pure brass adds about ₹3.43 per carton over galvanised, which pays for itself if rust would cause even one carton in 12 to be rejected.
+
+## Standards
+
+- IS 280 : 2006. Mild steel wire for general engineering purposes. Chemistry, diameter tolerance, tensile and the wrapping test.
+- IS 4826 : 1979. Hot dipped galvanized coatings on round steel wires. Minimum coating mass by diameter for light, medium and heavy classes.
+- IS 4454 (Part 1) : 2001. Steel wire for mechanical springs, patented and cold drawn, unalloyed. The SL / SM / SH and DM / DH grades and their tensile bands.

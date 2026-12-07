@@ -544,6 +544,15 @@
 
     var button = form.querySelector("button[type=submit]");
 
+    /* enquiry.html?intent=private-label (or dealer, sample, export, visit)
+       arrives with "What do you need?" already chosen, so the private label and
+       wholesale pages hand the buyer straight to the right question. */
+    var want = /[?&]intent=([a-z-]+)/.exec(location.search);
+    if (want) {
+      var opt = form.querySelector('select[name=intent] option[data-key="' + want[1] + '"]');
+      if (opt) opt.selected = true;
+    }
+
     function say(text){
       note.hidden = false;
       note.textContent = text;

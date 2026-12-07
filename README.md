@@ -39,6 +39,11 @@ and internally consistent, but they are placeholders. Replace them with real mil
 | PIN 401208 | footer, contact page, schema | **Done** — confirmed correct, 19 Aug 2026 |
 | Email `info@primewires.in` | footer, contact page | **Verify the mailbox exists** |
 | "ISO 9001:2015 certified" | homepage, about | **Done** — revision confirmed 21 Aug 2026. See note below. |
+| Private label / white label offer: own brand on spool label and carton, neutral packing, trial lot, 6 step process | `private-label-wire-manufacturing.html`, FAQ "Private label" section, llms.txt | **Confirm** — written from the site's existing "we make to your spec" positioning; check every line is something you actually offer |
+| Dealer / wholesale offer: trade prices, mixed loads, dispatch to dealer's customers | `wholesale-wire-supply.html`, FAQ, `dealers-guide-to-selling-stitching-wire.html` | **Confirm** |
+| Binding wire "8 to 12 kg per tonne of steel, about 1%" | `binding-wire-guide.html`, FAQ | **Confirm wording** — stated as a common estimating rule, not a Prime Wires figure |
+| Brass density: 8.52 in the calculator and new guides, 8.50 in `gi-vs-brass-stitching-wire.html` | gi-vs-brass article | **Pick one** — 8.52 is what `site.js` uses |
+| Stainless stitching wire specs | product page stays `noindex`; guides say "on request" | **Supply specs** to publish it |
 
 `GRADES` and `SIZES` in `site.js` are the single source of truth for both calculators and the
 material ladder. Change a number once there and it propagates.
@@ -89,7 +94,12 @@ galvanised-stitching-wire.html    Deep product page — the TEMPLATE for the oth
 cost-per-pin.html                 Cost per pin + length/weight calculators
 machine-compatibility.html        Machine finder + full reference table
 gi-vs-brass-stitching-wire.html   Flagship comparison article
-knowledge-centre.html             Article hub (2 live, 8 outlined)
+knowledge-centre.html             Guide hub: 27 guides in 5 groups (generated)
+faq.html                          69 answers in 9 categories (generated)
+glossary.html                     68 wire terms, DefinedTermSet schema (generated)
+private-label-wire-manufacturing.html  Landing page: private label / white label buyers
+wholesale-wire-supply.html        Landing page: dealers, distributors, retailers
+<26 guide pages>.html             See "Knowledge centre and AI files" below
 about.html                        Plant, quality regime, export
 contact.html                      Contact us: address, phone, email, directions
 enquiry.html                      Enquiry (RFQ) form, Netlify form "rfq"
@@ -102,13 +112,64 @@ assets/img/plant-*.jpg            Plant imagery at 16:9, 21:9 and 4:3
 
 build.py / pages.py / pages2.py   Page generator. Header, footer and schema live in build.py
 makeart.py                        Regenerates the interim SVG artwork
-robots.txt sitemap.xml llms.txt   Crawl + AI discovery
+robots.txt sitemap.xml           Crawl discovery
+llms.txt llms-full.txt            AI assistant summary + full site text (generated)
+*.html.md                         Markdown copy of every page, for AI assistants (generated)
+tools/content/                    Generator for guides, FAQ, glossary, hub, landing pages
+tools/llm/                        Generator for llms.txt, llms-full.txt and the .md copies
 .htaccess                         301 map from old URLs, compression, security headers
 ```
 
 **To edit a page:** change the content in `pages.py` / `pages2.py`, run `python3 pages.py &&
 python3 pages2.py`. To change the nav or footer everywhere, edit `build.py` once.
 `index.html` is hand-authored (its hero is bespoke) — edit it directly.
+
+## Knowledge centre and AI files
+
+Added Dec 2026. Everything here is generated from Python data files, so copy lives in one place
+and every page gets the same schema, linking and copy checks.
+
+**Rebuild after any content change, in this order:**
+
+```
+python3 tools/content/build.py
+python3 tools/llm/build_llm.py
+```
+
+The first writes the guides, FAQ, glossary, hub and landing pages, replaces the footer on every
+page, adds a "Related guides" block to product and tool pages, and refreshes `sitemap.xml`. It
+fails if any visible text contains a dash or hyphen (house style). The second writes `llms.txt`,
+`llms-full.txt` and a `.md` copy of every indexable page, and adds the
+`<link rel="alternate" type="text/markdown">` tag to each page. Pages marked `noindex` are skipped.
+
+| File | What it holds |
+|---|---|
+| `tools/content/template.py` | Header, footer, `<head>`, schema helpers, shared blocks |
+| `tools/content/build.py` | Article renderer, hub, footer and related guides injection, lint, sitemap |
+| `tools/content/data_stitching.py` | 11 stitching wire guides, including the size chart |
+| `tools/content/data_buyers.py` | 5 buyer guides: price, choosing a supplier, switching, importing, dealers |
+| `tools/content/data_steel.py` | 10 steel wire and wire product guides, including the SWG chart |
+| `tools/content/data_landing.py` | Private label and wholesale landing pages |
+| `tools/content/data_faq.py` | The 69 FAQ answers |
+| `tools/content/data_glossary.py` | The 68 glossary terms |
+| `tools/llm/llms-head.md`, `llms-tail.md` | Hand written top and bottom of `llms.txt` |
+
+**Who each piece is written for.** Box makers and printers choosing wire (gauge, coating, breakage,
+storage, export). Purchase managers replacing a supplier (supplier checklist, switching plan,
+quality tests, price guide). Brands wanting private or white label wire. Dealers, wholesalers and
+retailers buying to resell. Overseas importers. Site engineers and steel buyers (binding wire,
+SWG chart, H.B. vs H.H.B., galvanising, standards). Every guide ends with a route to the enquiry
+form; `enquiry.html?intent=private-label` and `?intent=dealer` preselect the right option.
+
+**How each guide is built to be found and quoted.** An "In short" answer at the top that reads
+correctly on its own; numbered sections; tables with captions; 3 to 4 FAQs with `FAQPage`
+schema; `TechArticle` or `Article` schema with date, publisher and topic; breadcrumbs; links to
+the products it covers and to three related guides. Figures come only from this site's own data
+or plain arithmetic on it (metres per kg = 1000 ÷ (width × thickness × density)). No prices,
+minimum orders, BIS licence or food contact claims are made.
+
+**Adding a guide.** Copy any entry in a `data_*.py` file, change the slug and copy, run both
+commands. It appears in the hub, the sitemap, `llms.txt` and `llms-full.txt` automatically.
 
 ---
 
@@ -183,11 +244,17 @@ reconstruction from the old site's machine list.
 - Clean semantic HTML, one `<h1>` per page, correct heading order.
 - Full schema graph: `Organization` (one node, referenced by `@id` from every page),
   `WebSite`, `BreadcrumbList` on every inner page, `FAQPage` on home / product / article /
-  machine pages, `TechArticle` on the comparison piece.
+  machine pages, `TechArticle` / `Article` on every guide, `Service` with `OfferCatalog` on the
+  private label and wholesale pages, `CollectionPage` on the hub, `DefinedTermSet` on the glossary.
 - FAQ answers are written to be **lifted whole** by an AI assistant — self-contained, specific,
   numeric, no "as mentioned above". This is the actual mechanic behind GEO.
-- `llms.txt` at root: a plain-text summary of the product range and the key technical facts,
-  which is what assistants read when they cannot parse the site.
+- `llms.txt` at root (llmstxt.org format): company summary, product facts, an index of every
+  guide, and 15 key answers. `llms-full.txt` holds the full text of every page in one file, and
+  every page has a Markdown copy at its own URL plus `.md`, linked from the page head.
+  `netlify.toml` serves the `.md` files as UTF-8 Markdown with `X-Robots-Tag: noindex`, so they
+  never compete with the HTML page in search results.
+- 26 guides, a 69 answer FAQ, a 68 term glossary and two B2B landing pages (private label,
+  wholesale), all cross linked, with "Related guides" on every product and tool page.
 - `robots.txt` explicitly allows GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot,
   Google-Extended and CCBot. Being cited is the entire point; do not block them.
 - Old `meta keywords`, `revisit-after`, `distribution`, `classification` and the custom
@@ -256,8 +323,15 @@ After launch, in order:
 - **Live chat** — not included. Add only if someone will genuinely answer it.
 - **Downloads centre** — the brief asks for PDF datasheets and certificates. The product pages are
   structured to take a downloads block; the PDFs need producing.
-- **Eight knowledge-centre articles** are outlined and titled but not written. They are the
-  content workstream, and content is the real bottleneck on a project like this — not design.
+- ~~Eight knowledge-centre articles outlined but not written.~~ **Done, Dec 2026:** 26 guides,
+  the FAQ, the glossary and two landing pages. See "Knowledge centre and AI files".
+- **Off site work, which on site content cannot replace:** a verified Google Business Profile for
+  the Waliv plant with photos and reviews; identical name, address and phone on IndiaMART,
+  TradeIndia, ExportersIndia and export directories; links from trade associations and customers.
+  AI assistants and Google both lean on these to decide who is a real manufacturer.
+- **After each deploy:** resubmit `sitemap.xml` in Search Console and request indexing for new
+  guides. Watch the Performance report for the queries each guide starts to rank for, and add a
+  FAQ answer or a guide where people search and find nothing.
 
 ---
 
@@ -268,5 +342,6 @@ narrow topic space; past roughly 50–60 pages you start producing near-duplicat
 each other and read as bulk-generated, which is now actively penalised rather than rewarded.
 
 Forty deep, specification-heavy, genuinely expert pages will outperform three hundred thin ones —
-in Google and in LLM retrieval both. The ten titles in the knowledge centre are the first tranche.
-Write those properly, measure, then extend.
+in Google and in LLM retrieval both. The site now has 27 guides and 69 FAQ answers, each covering a
+different question. Measure in Search Console before adding more, and extend where real queries
+show a gap.
